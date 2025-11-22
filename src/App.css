@@ -4,3 +4,32 @@ body,
     height: 100%;
     margin: 0;
 }
+
+.flex-container {
+    width: 700px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* border-style: solid; */
+}
+
+.flex-container > * {
+    width: 100px;
+    height: 100px;
+    /* border-style: solid; */
+    border-radius: 50px;
+    background-color: #DAA520;
+}
+
+div:nth-child(4n+1) {
+    align-self: flex-start;
+}
+
+div:nth-child(2n) {
+    align-self: center;
+}
+
+div:nth-child(3) {
+    align-self: flex-end;
+}
